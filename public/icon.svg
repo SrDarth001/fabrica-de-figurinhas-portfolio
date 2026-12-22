@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ícone geométrico de figurinha">
+  <rect width="64" height="64" rx="14" fill="#7ce3b1"/>
+  <path d="M16 22a6 6 0 0 1 6-6h20a6 6 0 0 1 6 6v14L36 48H22a6 6 0 0 1-6-6Z" fill="#142f24"/>
+  <path d="M36 48v-8a4 4 0 0 1 4-4h8Z" fill="#ecfff5"/>
+  <path d="M23 32c5-7 10-9 17-9" fill="none" stroke="#7ce3b1" stroke-width="3" stroke-linecap="round"/>
+</svg>
