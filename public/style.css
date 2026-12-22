@@ -1,0 +1,31 @@
+:root { color-scheme: dark; font: 16px/1.5 system-ui, sans-serif; color: #eff3f7; background: #11151b; }
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 35rem); margin: 2.5rem auto 3rem; }
+header { display: flex; align-items: center; gap: .85rem; }
+header img { flex: none; }
+.eyebrow { margin: 0; color: #91e4bf; font-size: .71rem; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 0; line-height: 1.17; font-size: clamp(1.47rem, 5vw, 2.1rem); }
+h2 { margin: 0 0 .4rem; font-size: 1.03rem; }
+.intro, .card p, footer, #status { color: #bac6d4; }
+.intro { margin: 1.05rem 0 1.4rem; }
+.card { background: #1c242d; border: 1px solid #394452; border-radius: 1rem; padding: 1.05rem; margin: .9rem 0; }
+.card p { margin: 0 0 .75rem; }
+button, .button { display: inline-block; border: 1px solid transparent; border-radius: .6rem; background: #7ce3b1; color: #10241b; font: inherit; font-weight: 720; padding: .58rem .8rem; text-decoration: none; cursor: pointer; }
+button:disabled { opacity: .55; cursor: wait; }
+.secondary { background: #2a3643; color: #eff3f7; border-color: #516276; }
+:focus-visible { outline: 2px solid #b6f5d7; outline-offset: 3px; }
+#cropFrame { position: relative; width: min(100%, 16rem); aspect-ratio: 1; margin: .75rem auto; overflow: hidden; border-radius: .65rem; background: #11151b; box-shadow: 0 0 0 2px #70dca7; }
+#cropFrame img, #cropFrame video { position: absolute; max-width: none; max-height: none; }
+.check, .control { display: flex; align-items: center; gap: .5rem; }
+.control { margin: .45rem 0; }
+.control span { width: 5.4rem; }
+.control input { min-width: 0; flex: 1; }
+input, progress { accent-color: #7ce3b1; }
+.actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .8rem; }
+#status:empty { display: none; }
+#status.error { color: #ffb2b4; }
+#progress { width: 100%; }
+#previewBox img { display: block; width: min(100%, 14rem); height: auto; aspect-ratio: 1; background: #11151b; border-radius: .65rem; margin: .7rem 0; }
+footer { font-size: .83rem; margin-top: 1.15rem; }

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Converta um GIF ou vídeo local em uma figurinha WebP animada.">
+  <title>Fábrica de Figurinhas | Demo local</title>
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./ffmpeg/ffmpeg.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="./icon.svg" alt="" width="52" height="52">
+      <div><p class="eyebrow">DEMO LOCAL</p><h1>Fábrica de Figurinhas</h1></div>
+    </header>
+    <p class="intro">Transforme um GIF ou vídeo em uma figurinha WebP animada. O arquivo não sai do seu navegador.</p>
+    <section class="card" aria-labelledby="pickerTitle">
+      <h2 id="pickerTitle">1. Escolha um arquivo</h2>
+      <p>Use GIF, MP4 ou WebM de até 40 MB. A figurinha usa até os primeiros 8 segundos.</p>
+      <button id="pickBtn" type="button">Escolher arquivo</button>
+      <input type="file" id="fileInput" accept=".gif,.mp4,.webm,image/gif,video/mp4,video/webm" hidden>
+    </section>
+    <section id="cropBox" class="card" aria-labelledby="cropTitle" hidden>
+      <h2 id="cropTitle">2. Ajuste o recorte</h2>
+      <div id="cropFrame" aria-hidden="true"></div>
+      <label class="check"><input type="checkbox" id="cropOn" checked> Cortar em quadrado</label>
+      <div id="cropCtls">
+        <label class="control"><span>Horizontal</span><input type="range" id="cropX" min="0" max="100" value="50"></label>
+        <label class="control"><span>Vertical</span><input type="range" id="cropY" min="0" max="100" value="50"></label>
+        <label class="control"><span>Zoom</span><input type="range" id="cropZ" min="100" max="300" value="100"></label>
+      </div>
+      <div class="actions"><button type="button" id="cropGo">Criar figurinha</button><button type="button" id="cropCancel" class="secondary">Cancelar</button></div>
+    </section>
+    <p id="status" role="status" aria-live="polite"></p>
+    <progress id="progress" max="1" value="0" aria-label="Conversão" hidden></progress>
+    <section id="previewBox" class="card" aria-labelledby="previewTitle" hidden>
+      <h2 id="previewTitle">Sua figurinha</h2>
+      <img id="previewImg" alt="Prévia da figurinha convertida" width="224" height="224">
+      <p id="sizeLabel"></p>
+      <a class="button" id="download" download="figurinha.webp">Baixar WebP</a>
+    </section>
+    <footer>Esta demo exporta o arquivo. A importação direta no WhatsApp não faz parte desta edição.</footer>
+  </main>
+</body>
+</html>
