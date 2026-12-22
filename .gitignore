@@ -1,0 +1,16 @@
+node_modules/
+coverage/
+.DS_Store
+.env
+.env.*
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.pem
+*.key
+*.wasm
+*.webp
+*.gif
+*.mp4
+*.webm
